@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indicadores</title>
+    <link rel="stylesheet" href="../css/indicadores.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="container">
+        <h1>Indicadores de Desempenho</h1>
+
+        <div class="grid-graficos">
+
+            <div class="card-grafico">
+                <h2>Estado Atual Depósitos</h2>
+                <canvas id="cvsDepEquip"></canvas>
+            </div>
+
+            <div class="card-grafico">
+                <h2>Média de Demora de Produção</h2>
+
+                <div id="filtroDemandas">
+                    <div class="elementoFiltro">
+                        <label for="ano">Escolha o ano:</label>
+                        <input type="number" list="anos" id="ano" name="ano" min="1900" max="2100">
+                        <datalist id="anos"></datalist>
+                    </div>
+
+                    <div id="meses">
+                        </div>
+
+                    <div class="elementoFiltro botoes-container">
+                        <button id="btnAplicarFiltro">Aplicar Filtro</button>
+                        <button id="btnLimparFiltro">Limpar Filtro</button>
+                    </div>
+                </div>
+
+                <div id="mediaTempoProducao" class="valor-medio-box">
+                    </div>
+            </div>
+
+            <div class="card-grafico">
+                <h2>Apuração de defeitos por revisão</h2>
+
+                <div id="filtroRevisoes">
+                    <div class="elementoFiltro">
+                        <label for="anoRevisoes">Escolha o ano:</label>
+                        <input type="number" list="anosRevisoes" id="anoRevisoes" name="anoRevisoes" min="1900" max="2100">
+                        <datalist id="anosRevisoes"></datalist>
+                    </div>
+
+                    <div id="mesesRevisoes">
+                        </div>
+
+                    <div class="elementoFiltro botoes-container">
+                        <button id="btnAplicarFiltroRevisoes">Aplicar Filtro</button>
+                        <button id="btnLimparFiltroRevisoes">Limpar Filtro</button>
+                    </div>
+                </div>
+
+                <canvas id="cvsFalhas"></canvas>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../js/indicadores.js"></script>
+</body>
+</html>
